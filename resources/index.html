@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>BeamNG.drive</title>
+        <link rel="icon" href="../favicon.png">
+        <link rel="stylesheet" href="styles.css">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@100..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    </head>
+
+    <body>
+        <header>
+            <button class="menu-button-mobile" onclick="openMobileNavMenu()"></button>
+            <a class="logo" href="https://www.beamng.com/game/" title="BeamNG.drive"></a>
+            <nav class="links-container">
+                <a class="links" href="https://www.beamng.com/game/news/" title="News">News</a>
+                <a class="links" href="https://www.beamng.com/forums/" title="Forums">Forums</a>
+                <a class="links links-active" href="../resources/" title="Mods">Mods</a>
+                <a class="links" href="https://documentation.beamng.com/" title="Documentation">Documentation</a>
+                <a class="links" href="https://beamng.com/game/support/policies/forum-rules/" title="Forun rules">Forum rules</a>
+            </nav>
+            <div class="actions">
+                <div class="searchbar-desktop">
+                    <form><div class="search-menu-desktop">
+                        <input type="text" placeholder="Search" name="search" title="Search" class="search-input-desktop">
+                        </div></form>
+                </div>
+                <div class="account">
+                    <div class="account-status"></div>
+                    <button class="account-button" onclick="openUserMenu()"></button>
+                </div>
+            </div>
+        </header>
+
+        <div id="mobile-side-menu-background" onclick="closeMobileNavMenu()" class="mobile-side-menu-background"></div>
+        <div class="mobile-side-menu" id="mobile-side-menu">
+            <form><div class="searchbar-mobile">
+                <div class="search-menu-mobile">
+                    <input type="text" placeholder="Search" name="search" title="Search" class="search-input-mobile">
+                </div>
+            </div></form>
+            <nav class="links-container-mobile">
+                <a class="links-mobile" href="https://www.beamng.com/game/news/" title="News">News</a>
+                <a class="links-mobile" href="https://www.beamng.com/forums/" title="Forums">Forums</a>
+                <a class="links-mobile" href="../resources/" title="Mods">Mods</a>
+                <a class="links-mobile" href="https://documentation.beamng.com/" title="Documentation">Documentation</a>
+                <a class="links-mobile" href="https://beamng.com/game/support/policies/forum-rules/" title="Forun rules">Forum rules</a>
+            </nav>
+        </div>
+
+        <div id="account-menu" class="account-menu">
+            <div class="menu-user"><div class="menu-userimg"></div><div class="menu-username"></div></div>
+        </div>
+
+        <main>
+            <p><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></p>
+        </main>
+        <footer>
+            <div class="socials">
+                <a class="social fa-brands fa-facebook" title="Facebook" href="https://www.facebook.com/BeamNGPhysics" target="_blank"></a>
+                <a class="social fa-brands fa-youtube" title="YouTube" href="https://www.youtube.com/user/beamng" target="_blank"></a>
+                <a class="social fa-brands fa-discord" title="Discord" href="https://discord.gg/YKcSWAy" target="_blank"></a>
+                <a class="social fa-brands fa-instagram" title="Instagram" href="https://www.instagram.com/beamng.official/" target="_blank"></a>
+                <a class="social fa-brands fa-github" title="GitHub" href="https://github.com/BeamNG/" target="_blank"></a>
+                <a class="social fa-brands fa-twitter" title="Twitter" href="https://twitter.com/beamng" target="_blank"></a>
+                <a class="social fa-brands fa-tiktok" title="TikTok" href="https://www.tiktok.com/@_beamng" target="_blank"></a>
+                <a class="social fa-brands fa-vk" title="VK" href="https://vk.com/beamng" target="_blank"></a>
+                <a class="social fa-brands fa-bluesky" title="BlueSky" href="https://bsky.app/profile/beamng.com" target="_blank"></a>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
